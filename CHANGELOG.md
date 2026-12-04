@@ -26,6 +26,7 @@
 - `data/profile` 新增 `quanttide-tech/fanzhongchen/`：顾问示例作品「晨巷咖啡馆」记录（初版与「雨停之前」新版，各含单文件 HTML 作品）
 - `data/insight` 新增 `vibe-coding/three-version-demo.md`：示例作品三版迭代的教学启发（AI 默认加参数，加理由要人点）
 - `data/insight` 新增 `bylaw-legislation-deviation.md`：章程立法偏差反思（2026-12-04）
+- `docs/handbook` 新增 `index.md` 与 `stages/`：生命周期按章程第一条六动词分六阶段，每阶段一篇（当前做法记实、未定项单列）
 
 ## [v0.0.2] - 2026-08-26
 

@@ -21,6 +21,7 @@
 - `apps/qtcloud-learn` 新增 `src/lite`（学员作品合集站，React + Vite 静态站，部署走 `lite/*` tag → OSS 桶 + CDN）
 - `apps/qtcloud-learn` provider 预留产出物读取接口 `GET /artifacts`（对齐 lite 作品卡，数据源未接、lite 暂不接入；API 禁止 `/api/v1` 一类前缀）
 - `data/profile` 新增 `quanttide-tech/fanzhongchen/`：顾问示例作品「晨巷咖啡馆」记录（初版与「雨停之前」新版，各含单文件 HTML 作品）
+- `data/insight` 新增 `vibe-coding/three-version-demo.md`：示例作品三版迭代的教学启发（AI 默认加参数，加理由要人点）
 
 ## [v0.0.2] - 2026-08-26
 

@@ -27,6 +27,7 @@
 - `data/insight` 新增 `vibe-coding/three-version-demo.md`：示例作品三版迭代的教学启发（AI 默认加参数，加理由要人点）
 - `data/insight` 新增 `bylaw-legislation-deviation.md`：章程立法偏差反思（2026-12-04）
 - `docs/handbook` 新增 `index.md` 与 `stages/`：生命周期按章程第一条六动词分六阶段，先成文 record、reuse 两篇（当前做法记实、未定项单列，其余四阶段待写）
+- `data/report` 新增 `vibe-coding/hello-world.md`：学生作品 UI/UX 问题的结论（受差模型影响、可玩性影响学生收到的反馈），改进方案待定
 
 ## [v0.0.2] - 2026-08-26
 

@@ -10,6 +10,8 @@
 
 ## [Unreleased]
 
+- 挂载 `data/history`、`data/library`、`data/report` 三仓，补齐 data 全集
+
 ### 变更
 
 - 实验室子模块改名：`examples/default` → `examples/quanttide-learn-lab`（仓 quanttide-laboratory-of-learning-management → quanttide-learn-lab）

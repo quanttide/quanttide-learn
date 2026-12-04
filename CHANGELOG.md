@@ -19,6 +19,7 @@
 
 - 注册子模块：`apps/qtclass`（量潮课堂，与 quanttide-course/apps 共用；学习云与课堂联调）
 - `apps/qtcloud-learn` 新增 `src/lite`（学员作品合集站，React + Vite 静态站，部署走 `lite/*` tag → OSS 桶 + CDN）
+- `apps/qtcloud-learn` provider 预留产出物读取接口 `GET /artifacts`（对齐 lite 作品卡，数据源未接、lite 暂不接入；API 禁止 `/api/v1` 一类前缀）
 
 ## [v0.0.2] - 2026-08-26
 

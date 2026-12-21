@@ -14,6 +14,7 @@
 
 ### 变更
 
+- 学习云 Class 新增展示投影字段 `signup` / `note` / `sections`（toolkit / 规格 / provider 同步），原 qtclass 侧车班级展示投影归位学习云
 - 实验室子模块改名：`examples/default` → `examples/quanttide-learn-lab`（仓 quanttide-laboratory-of-learning-management → quanttide-learn-lab）
 - `docs/bylaw` 章程重写为质量管理标准：九章 26 条（职能定义 + 六类合格标准 + 认定与处置 + 修订），操作步骤与模型概念全部出章程
 
